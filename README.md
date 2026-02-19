@@ -16,11 +16,3 @@ SI-CAPEK adalah aplikasi manajemen kinerja pegawai berbasis **Google Apps Script
 - **Storage:** Google Drive API.
 - **Integrasi:** Google Calendar API.
 
-## 📸 Tampilan Aplikasi
-[Tambahkan screenshot aplikasi di sini]
-
-## 🚀 Instalasi
-1. Salin kode `Code.gs` dan `index.html` ke proyek Apps Script baru Anda.
-2. Buat Spreadsheet dengan nama sheet sesuai konfigurasi: `DB_USER`, `DB_LOGBOOK`, `DB_CUTI`, `DB_JATAH`, dll.
-3. Sesuaikan `SPREADSHEET_URL`, `FOLDER_FOTO_ID`, dan `CAL_ID` pada file `Code.gs`.
-4. Deploy sebagai Web App.
